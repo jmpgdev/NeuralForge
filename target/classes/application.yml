@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: dl4j-demo
+
+server:
+  port: 8080
+
+# Configuración personalizada para DL4J
+dl4j:
+  model:
+    # Directorio donde se guardarán los modelos entrenados
+    save-path: ./models
+    # Número de épocas por defecto para entrenamiento
+    default-epochs: 1000
+    # Learning rate por defecto
+    default-learning-rate: 0.01
+
+logging:
+  level:
+    com.demo.dl4j: DEBUG
+    org.deeplearning4j: INFO
+    org.nd4j: WARN
